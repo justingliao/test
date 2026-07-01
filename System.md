@@ -1,0 +1,2 @@
+# 軟體兼容性
+目前搭載Apple晶片的 MacBook Air 具備極佳的軟體兼容性。絕大多數日常辦公、創作及娛樂軟體（如 Microsoft 365、Adobe 系列、瀏覽器等）皆有原生支援版本，運行流暢。針對專為舊型Intel處理器設計的應用程式，系統內建的 Rosetta 2 自動轉換技術能讓其順暢運行。雖然macOS系統無法直接安裝Windows執行檔，但若需使用特定Windows軟體，用戶可透過 Parallels Desktop 等虛擬機軟體來滿足需求。不過需注意，少數深度依賴Windows底層架構的專業工業軟體、特定遊戲或無macOS原生支援的舊版商業系統，在Mac上仍無法使用。
